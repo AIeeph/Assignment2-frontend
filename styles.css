@@ -1,0 +1,44 @@
+.header {
+    background-color: blue;
+    text-align: center;
+    padding: 20px;
+}
+.navbar {
+    background-color: black;
+    overflow: hidden;
+}
+
+.navbar a {
+    float: left;
+    color: white;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    background-color: aliceblue;
+    color: black;
+}
+
+.siderbar {
+    float: left;
+    width: 25;
+    background: #f4f4f4;
+    padding: 15px;
+    box-sizing: border-box;
+}
+
+.content {
+    float: left;
+    width: 75;
+    padding: 15 px;
+    box-sizing: border-box;
+}
+
+.footer {
+    clear: both;
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table and</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Table and Forms</h1>
+    <h2>Tables for students</h2>
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Grades</th>
+        </tr>
+        <tr>
+            <td>Ernar</td> 
+            <td>Web-Technology</td>
+            <td>80.00</td>
+        </tr>
+        <tr class="highlights-row"> 
+            <td>Yerkebulan</td>
+            <td>Calculus 2</td>
+            <td>100.00</td>
+        </tr>
+        <tr>
+            <td>Kairat Nurtas</td>
+            <td>Music</td>
+            <td>100.00</td>
+        </tr>
+    </table>
+    <form>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name"><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"><br>
+        <label for="role">Role:</label><br>
+        <select id="role">
+        <option>Student</option>
+        <option>Teacher</option>
+        <option>Guest</option>
+        </select><br><br>
+        <label>Take a news?</label>
+        <input type="radio" name="news" value="yes">yes
+        <input type="radio" name="news" value="no">no <br><br>
+        <label for="message">Comments:</label>
+        <textarea name="message" id="message"Comments></textarea><br><br>
+
+        <button>Submit</button>
+
+    </form>
+    
+</body>
+</html>
